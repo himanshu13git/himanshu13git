@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Himanshu 👋
 
-<!--
-**himanshu13git/himanshu13git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack TypeScript developer building real production systems.
 
-Here are some ideas to get you started:
+## 🚀 Main Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spxcels
+A full-stack phone specifications platform.
+
+**Tech Stack:**
+- Next.js
+- NestJS
+- PostgreSQL
+- Prisma
+- TypeScript
+- NX Monorepo
+
+🔗 Project: https://github.com/spxcels/Spxcels
+
+---
+
+## 🧠 Currently Focused On
+
+- Building scalable full-stack systems
+- Backend architecture (NestJS + PostgreSQL)
+- Clean monorepo development
+- Open-source collaboration
+
+---
+
+## 📫 Connect
+
+- GitHub: https://github.com/himanshu13git
